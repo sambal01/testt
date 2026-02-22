@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechnologO – Explore the Future</title>
+
+    <!-- Meta description for SEO -->
+    <meta
+      name="description"
+      content="TechnologO is a futuristic technology brand focused on immersive VR, AR, and next‑gen digital experiences. Explore the future today."
+    />
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Fonts: Futuristic, clean sans-serif pair -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ================= HEADER / NAVBAR ================= -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <!-- Brand Logo / Name -->
+        <a href="#home" class="logo">
+          <span class="logo-mark">T</span>
+          <span class="logo-text">TechnologO</span>
+        </a>
+
+        <!-- Primary Navigation -->
+        <nav class="nav" aria-label="Primary navigation">
+          <button
+            class="nav-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+          </button>
+
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#products" class="nav-link">Products</a></li>
+            <li><a href="#contact" class="nav-link">Contact Us</a></li>
+            <li><a href="#about" class="nav-link">About Us</a></li>
+          </ul>
+        </nav>
+
+        <!-- Primary CTA in navigation -->
+        <a href="#signup" class="btn btn-ghost nav-cta">Sign Up</a>
+        <a href="#signin" class="btn btn-outline nav-cta">Sign In</a>
+      </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <main id="home" class="hero">
+      <div class="container hero-inner">
+        <!-- Left Side: Content Area -->
+        <section class="hero-content" aria-labelledby="hero-title">
+          <p class="eyebrow">Virtual · Augmented · Beyond</p>
+          <h1 id="hero-title" class="hero-title">
+            EXPLORE
+            <span class="hero-title-highlight">THE FUTURE</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Step into immersive realities powered by cutting-edge VR and AR
+            technology. TechnologO designs next-generation experiences that
+            transform how you play, work, and connect.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Read More</a>
+            <button class="btn btn-ghost" type="button" id="watch-demo-btn">
+              Watch Demo
+            </button>
+          </div>
+
+          <!-- Social Media Icons / Links -->
+          <div class="hero-social" aria-label="Social media">
+            <span class="hero-social-label">Follow us</span>
+            <a href="#" class="social-pill" aria-label="Visit Twitter">
+              <span>Twitter</span>
+            </a>
+            <a href="#" class="social-pill" aria-label="Visit Instagram">
+              <span>Instagram</span>
+            </a>
+            <a href="#" class="social-pill" aria-label="Visit Facebook">
+              <span>Facebook</span>
+            </a>
+            <a href="#" class="social-pill" aria-label="Visit YouTube">
+              <span>YouTube</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Right Side: Visual / VR Image Area -->
+        <section class="hero-visual" aria-hidden="true">
+          <div class="orb orb-large"></div>
+          <div class="orb orb-small"></div>
+          <div class="hero-card">
+            <div class="hero-card-glow"></div>
+            <div class="hero-figure">
+              <!-- This block simulates a VR headset subject using gradients and shapes.
+                   Replace with a real image if desired. -->
+              <div class="figure-headset"></div>
+              <div class="figure-face"></div>
+              <div class="figure-shoulders"></div>
+            </div>
+            <div class="hero-stats">
+              <div class="stat">
+                <span class="stat-label">Latency</span>
+                <span class="stat-value">4 ms</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Field of View</span>
+                <span class="stat-value">220°</span>
+              </div>
+              <div class="stat">
+                <span class="stat-label">Immersion</span>
+                <span class="stat-value">Ultra+</span>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- ================= PRODUCTS SECTION ================= -->
+    <section id="products" class="section section-alt">
+      <div class="container section-inner">
+        <header class="section-header">
+          <p class="eyebrow">Products</p>
+          <h2 class="section-title">Immersive Tech Suite</h2>
+          <p class="section-subtitle">
+            Built for tech enthusiasts, creators, and innovators who want to
+            lead the next digital revolution.
+          </p>
+        </header>
+
+        <div class="grid products-grid">
+          <article class="card product-card">
+            <h3 class="card-title">TechnologO One</h3>
+            <p class="card-body">
+              Flagship VR headset with ultra-low latency and cinematic clarity
+              for fully immersive environments.
+            </p>
+          </article>
+
+          <article class="card product-card">
+            <h3 class="card-title">TechnologO AR Studio</h3>
+            <p class="card-body">
+              Augmented reality toolkit for developers and creators building
+              interactive, spatial experiences.
+            </p>
+          </article>
+
+          <article class="card product-card">
+            <h3 class="card-title">TechnologO Cloud</h3>
+            <p class="card-body">
+              Scalable cloud platform optimized for real-time 3D rendering and
+              collaborative virtual workspaces.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="section">
+      <div class="container section-inner about-layout">
+        <div>
+          <header class="section-header">
+            <p class="eyebrow">About Us</p>
+            <h2 class="section-title">Designed for the Future</h2>
+          </header>
+          <p class="section-subtitle">
+            We are a team of engineers, designers, and dreamers dedicated to
+            crafting immersive technologies that feel intuitive, human, and
+            endlessly powerful.
+          </p>
+        </div>
+
+        <ul class="about-list">
+          <li>Built for early adopters and digital creators.</li>
+          <li>Engineered for low friction, high immersion experiences.</li>
+          <li>Focused on usability, accessibility, and performance.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT / SIGN-IN SECTION ================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container section-inner contact-layout">
+        <div>
+          <header class="section-header">
+            <p class="eyebrow">Contact</p>
+            <h2 class="section-title">Let’s Build What’s Next</h2>
+          </header>
+          <p class="section-subtitle">
+            Have a project in mind or want early access? Reach out and we’ll
+            get back to you with next steps.
+          </p>
+        </div>
+
+        <!-- Sign Up and Sign In forms -->
+        <div class="forms-row">
+          <!-- Sign Up form -->
+          <form id="signup" class="card contact-form" novalidate action="signup.php" method="POST">
+            <h3 class="card-title">Sign Up</h3>
+            <div class="field">
+              <label for="signup-name">Full Name</label>
+              <input
+                type="text"
+                id="signup-name"
+                name="name"
+                placeholder="Your name"
+                required
+                autocomplete="name"
+              />
+            </div>
+            <div class="field">
+              <label for="signup-email">Email</label>
+              <input
+                type="email"
+                id="signup-email"
+                name="email"
+                placeholder="you@example.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+            <div class="field">
+              <label for="signup-password">Password</label>
+              <input
+                type="password"
+                id="signup-password"
+                name="password"
+                placeholder="At least 6 characters"
+                required
+                minlength="6"
+                autocomplete="new-password"
+              />
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">Create Account</button>
+            <p class="form-message" id="signup-form-message" role="status"></p>
+          </form>
+
+          <!-- Sign In form -->
+          <form id="signin" class="card contact-form" novalidate action="signin.php" method="POST">
+            <h3 class="card-title">Sign In</h3>
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+            <div class="field">
+              <label for="password">Password</label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                required
+                minlength="6"
+                autocomplete="current-password"
+              />
+            </div>
+            <button type="submit" class="btn btn-primary form-submit">Sign In</button>
+            <p class="form-message" id="form-message" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> TechnologO. All rights reserved.</span>
+        <span class="footer-tagline">Explore the Future.</span>
+      </div>
+    </footer>
+
+    <!-- Main script -->
+    <script src="script.js"></script>
+  </body>
+</html>
+
